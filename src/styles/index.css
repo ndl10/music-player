@@ -9,3 +9,93 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+body 
+{background-color: rgb(34, 213, 133);}
+
+
+/* Base: quitamos estilos nativos y de Bootstrap en el input */
+.form-range.custom-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  background: transparent; /* importante: el color lo pinta el track */
+  height: 1.5rem; /* opcional, similar a Bootstrap */
+}
+
+/* === WebKit (Chrome, Edge Chromium, Safari) === */
+.form-range.custom-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 6px;
+  /* Verde hasta --progress, morado desde --progress hasta el final */
+  background: linear-gradient(
+    to right,
+    #37ea79 0%,
+    #37ea79 var(--progress, 0%),
+    #d286f8 var(--progress, 0%),
+    #d286f8 100%
+  ) !important;
+}
+
+.form-range.custom-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -4px;            /* centra el thumb sobre una pista de 6px */
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #0edc75;         /* tu verde de ejemplo */
+  border: 2px solid #6d28d9;   /* morado */
+  cursor: pointer;
+}
+
+/* === Firefox === */
+.form-range.custom-range::-moz-range-track {
+  height: 6px;
+  border-radius: 6px;
+  background: #6d28d9; /* morado = pista completa */
+}
+
+.form-range.custom-range::-moz-range-progress {
+  height: 6px;
+  border-radius: 6px;
+  background: #22c55e; /* verde = progreso */
+}
+
+.form-range.custom-range::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #20e482;
+  border: 2px solid #803fe8;
+  cursor: pointer;
+}
+
+/* (Opcional) Mejora accesible para foco */
+.form-range.custom-range:focus-visible {
+  outline: 2px solid #7f42e1;
+  outline-offset: 2px;
+}
+
+.icon-btn {
+  background: none !important;
+  border: none !important;
+  padding: 0;
+  color: white;
+}
+
+.icon-btn:hover {
+  color: #d286f8; /* Morado bonito al hover */
+  transform: scale(1.1);
+  transition: all 0.2s ease;
+}
+
+h1{
+    color: #d286f8;
+}
+h3{
+  color:#d286f8;
+}
+
+li{
+  color:#d286f8;
+}

@@ -1,4 +1,5 @@
 import React from "react";
+import MusicPlayer from "./MusicPlayer";
 
 //include images into your bundle
 import rigoImage from "../../img/rigo-baby.jpg";
@@ -6,21 +7,17 @@ import rigoImage from "../../img/rigo-baby.jpg";
 //create your first component
 const Home = () => {
 	return (
-		<div className="text-center">
-            
+		<div className=" container text-center p-3">
 
-			<h1 className="text-center mt-5">Hello Rigo!</h1>
-			<p>
-				<img src={rigoImage} />
-			</p>
-			<a href="#" className="btn btn-success">
-				If you see this green button... bootstrap is working...
-			</a>
-			<p>
-				Made by{" "}
-				<a href="http://www.4geeksacademy.com">4Geeks Academy</a>, with
+
+			<h2 className="text-center mt-5">WELCOME TO THE NEWEST MUSIC PLAYER</h2>
+			<div>
+				<MusicPlayer />
+			</div>
+			<footer>
+				Made by nacho jaeger, with
 				love!
-			</p>
+			</footer>
 		</div>
 	);
 };
